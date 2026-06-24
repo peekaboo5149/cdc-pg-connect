@@ -1,4 +1,9 @@
 # cdc-pg-connect
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-CDC-blue)
+![Debezium](https://img.shields.io/badge/Debezium-1.9.7-green)
+![Kafka Connect](https://img.shields.io/badge/Kafka%20Connect-6.2.0-orange)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
+![Redpanda](https://img.shields.io/badge/Redpanda-Compatible-red)
 
 A production-ready Kafka Connect image for PostgreSQL Change Data Capture (CDC) and PostgreSQL JDBC integrations.
 
