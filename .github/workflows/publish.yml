@@ -88,5 +88,5 @@ jobs:
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-          repository: peekaboo51490/cdc-pg-connect
+          repository: ${{ secrets.DOCKERHUB_USERNAME }}/${{ github.repository }}
           readme-filepath: ./README.md
