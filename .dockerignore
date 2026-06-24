@@ -1,0 +1,68 @@
+# Git
+.git
+.gitignore
+.github
+
+# IDEs
+.idea
+.vscode
+
+# Documentation
+README.md
+docs/
+
+# Logs
+*.log
+logs/
+
+# Environment Files
+.env
+.env.*
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Local Development Files
+local/
+sandbox/
+
+# Kubernetes
+*.kubeconfig
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+
+# Build Outputs
+build/
+dist/
+out/
+
+# Docker Artifacts
+*.tar
+*.tar.gz
+*.tgz
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Docs
+*.md
+.docker/
